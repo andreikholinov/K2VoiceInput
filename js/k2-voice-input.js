@@ -1,4 +1,10 @@
-/*! K2 Voice Input | v0.2.1 | Author: Andrey Kholinov, 2026 */
+/*!
+ * K2 Voice Input | v0.2.1
+ * Author: Andrey Kholinov
+ * Copyright (c) 2026 Andrey Kholinov
+ * SPDX-License-Identifier: MIT
+ * Licensed under the MIT License. See LICENSE.
+ */
 (function () {
     "use strict";
 

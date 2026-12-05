@@ -8,6 +8,8 @@ K2 Voice Input adds multilingual speech-to-text dictation to an existing, standa
 
 **Author: Andrey Kholinov (2026)**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 ## Features
 
 - Start, stop and cancel voice dictation with a microphone button.
@@ -35,7 +37,7 @@ No KEDS installation, additional JavaScript dependency, SmartObject, database ch
 
 ### 1. Host the library
 
-Download the repository or release ZIP and extract it. On the K2 web server, create the following directory structure and copy only the `js/k2-voice-input.js` file to the public static directory:
+Download the repository or release ZIP and extract it. On the K2 web server, create the following directory structure and copy `js/k2-voice-input.js` to the public static directory shown below. Keep the `LICENSE` file alongside the distributed JavaScript to retain the copyright and permission notice:
 
 ```text
 C:\K2Extensions\K2VoiceInput\js\k2-voice-input.js
@@ -185,7 +187,7 @@ Expected result: `"0.2.1"`.
 
 ## Validation and limitations
 
-Development testing has included Chrome and Edge dictation, the standard K2 Text Area, Changed/Transfer Data behavior, IIS-hosted loading, and live transcription. The maintainer has also confirmed light/dark and alternative KEDS themes in an Insurance Claims demo using an explicit token mapping. These observations are not a comprehensive browser or K2 version certification. The packaged JS retains the same executable code as that deployment; only the author comment has been added. Mobile browsers, alternate K2 releases, accessibility and production-specific validation require additional testing.
+Development testing has included Chrome and Edge dictation, the standard K2 Text Area, Changed/Transfer Data behavior, IIS-hosted loading, and live transcription. The maintainer has also confirmed light/dark and alternative KEDS themes in an Insurance Claims demo using an explicit token mapping. These observations are not a comprehensive browser or K2 version certification. The packaged JS retains the same executable code as that deployment; only the author and license header has been updated. Mobile browsers, alternate K2 releases, accessibility and production-specific validation require additional testing.
 
 The integration uses SmartForms DOM conventions, which can change across K2 releases. This is an independent extension, not a built-in Nintex control or a vendor-certified solution. Whisper, local speech processing, automatic language detection and AI text improvement are future work, not features of this version.
 
@@ -197,6 +199,6 @@ The integration uses SmartForms DOM conventions, which can change across K2 rele
 
 ## Licensing and support
 
-This repository package is prepared for publication. A distribution license has not yet been selected. The maintainer should confirm publication rights and add the applicable license before inviting public reuse. No license to third-party products or trademarks is implied. Nintex and K2 are referenced only to identify the compatible platform.
+K2 Voice Input is released under the [MIT License](LICENSE). Copyright (c) 2026 Andrey Kholinov. You may use, modify and redistribute the software, including commercially, provided that the copyright and permission notices are retained in copies or substantial portions of the software. The software is provided as is, without warranty. The license applies to this project, not to Nintex K2, KEDS or third-party products or trademarks. Nintex and K2 are referenced only to identify the compatible platform.
 
-Report reproducible issues through the repository's Issues page once it is published. Include the K2 version, browser, relevant configuration and sanitized console output. Do not attach confidential claim data, transcripts or recordings.
+Report reproducible issues through the repository's Issues page. Include the K2 version, browser, relevant configuration and sanitized console output. Do not attach confidential claim data, transcripts or recordings.

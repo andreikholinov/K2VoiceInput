@@ -2,6 +2,8 @@
 
 ## 0.2.1 — Standalone preview
 
+- Licensing update: added the MIT License, SPDX header and license information in documentation. No executable code changes.
+
 - Standalone IIS-hosted JavaScript library with a Data Label loader and per-field configuration.
 - Live and separate-preview dictation modes, cancel, append/replace, timer and optional real audio waveform.
 - Multiple instances and a single active recognition session per document.
