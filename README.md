@@ -1,14 +1,31 @@
-# K2 Voice Input
+<h1 align="center">K2 Voice Input</h1>
 
-**Give your SmartForms a voice.**
+<p align="center"><strong>Give your SmartForms a voice.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/andreikholinov/K2VoiceInput/releases"><img src="https://img.shields.io/badge/Version-0.2.1-8439A6" alt="Version 0.2.1"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Platform-Nintex_K2-8439A6" alt="Nintex K2">
+  <img src="https://img.shields.io/badge/JavaScript-Standalone-F7DF1E" alt="Standalone JavaScript">
+  <a href="https://github.com/andreikholinov/K2VoiceInput/releases"><img src="https://img.shields.io/github/downloads/andreikholinov/K2VoiceInput/total?color=8439A6&amp;logo=github" alt="Total release asset downloads"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/andreikholinov/K2VoiceInput/releases/download/v0.2.1-mit/K2VoiceInput_v0.2.1_MIT.zip"><img src="https://img.shields.io/badge/DOWNLOAD-K2_VOICE_INPUT-8439A6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download K2 Voice Input v0.2.1 ZIP"></a>
+</p>
+
+<p align="center">Free &amp; Open Source · MIT License · v0.2.1 Preview</p>
+<p align="center">
+  <a href="https://github.com/andreikholinov/K2VoiceInput/releases">All Releases</a>
+  · <a href="#quick-start">Installation Guide</a>
+  · <a href="https://github.com/andreikholinov/K2VoiceInput/issues">Report an Issue</a>
+</p>
+
+<hr>
 
 K2 Voice Input adds multilingual speech-to-text dictation to an existing, standard Nintex K2 SmartForms Text Area. Users can speak instead of typing, review the result, and continue using the form as usual. It is a lightweight, independent JavaScript extension, not a custom K2 control.
 
-**Current release: v0.2.1 — Preview**
-
 **Author: Andrey Kholinov (2026)**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Features
 
