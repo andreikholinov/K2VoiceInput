@@ -1,0 +1,66 @@
+<script>
+(function () {
+    var url = "/K2Extensions/K2VoiceInput/js/k2-voice-input.js?v=0.2.1";
+    var config = {
+        controlName: "Comments Text Area",
+        dataLabelName: "Mic_DataLabel",
+        provider: "browser",
+        defaultLanguage: "en-US",
+        appendText: true,
+        liveInTextArea: true,
+        showWaveform: true,
+        designSystem: "keds",
+        theme: "auto",
+        tokens: {
+            colorPrimary: "var(--x-button-primary-bg, var(--x-accent, #8439A6))",
+            colorOnPrimary: "var(--x-button-primary-text, #fff)",
+            surface: "var(--x-bg-surface, var(--vi-default-bg))",
+            surfaceSecondary: "var(--x-bg-hover, var(--vi-default-soft))",
+            textPrimary: "var(--x-label-text, var(--x-text-primary, var(--vi-default-fg)))",
+            textSecondary: "var(--x-label-muted, var(--x-text-secondary, var(--vi-default-muted)))",
+            border: "var(--x-border-default, var(--vi-default-line))",
+            radius: "var(--keds-theme-surface-radius, var(--keds-radius-lg, 12px))",
+            radiusButton: "var(--keds-radius-md, 8px)",
+            colorSuccess: "var(--x-success, var(--vi-default-ok))",
+            colorError: "var(--x-danger, var(--vi-default-error))",
+            fontFamily: "var(--keds-font-family, var(--x-font-family, inherit))",
+            fontSize: "var(--keds-font-size-sm, 13px)",
+            shadow: "var(--keds-theme-surface-shadow, none)"
+        }
+    };
+    if (!window.__k2viLoad021) {
+        window.__k2viLoad021 = window.K2VoiceInput && window.K2VoiceInput.version === "0.2.1"
+            ? Promise.resolve(window.K2VoiceInput)
+            : new Promise(function (resolve, reject) {
+                var script = document.createElement("script");
+                script.src = url;
+                script.onload = function () {
+                    if (window.K2VoiceInput && window.K2VoiceInput.version === "0.2.1") {
+                        resolve(window.K2VoiceInput);
+                    } else {
+                        reject(new Error("Voice Input library version mismatch"));
+                    }
+                };
+                script.onerror = function () {
+                    script.remove();
+                    reject(new Error("Could not load " + url));
+                };
+                document.head.appendChild(script);
+            }).catch(function (error) {
+                delete window.__k2viLoad021;
+                throw error;
+            });
+    }
+    window.__k2viLoad021.then(function (api) {
+        return api.init(config).then(function (instance) {
+            var cell = instance.target.closest('[layouttype="cell"]');
+            if (cell && !cell.contains(instance.element)) {
+                cell.appendChild(instance.element);
+            }
+            return instance;
+        });
+    }).catch(function (error) {
+        console.error("[K2 Voice Input]", error);
+    });
+})();
+</script>

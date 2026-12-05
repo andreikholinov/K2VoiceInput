@@ -1,0 +1,44 @@
+<script>
+(function () {
+    var url = "/K2Extensions/K2VoiceInput/js/k2-voice-input.js?v=0.2.1";
+    var config = {
+        controlName: "Comments Text Area",
+        dataLabelName: "Mic_DataLabel",
+        provider: "browser",
+        defaultLanguage: "en-US",
+        appendText: true,
+        liveInTextArea: true,
+        showWaveform: true,
+        designSystem: "standalone",
+        theme: "auto"
+    };
+    if (!window.__k2viLoad021) {
+        window.__k2viLoad021 = window.K2VoiceInput && window.K2VoiceInput.version === "0.2.1"
+            ? Promise.resolve(window.K2VoiceInput)
+            : new Promise(function (resolve, reject) {
+                var script = document.createElement("script");
+                script.src = url;
+                script.onload = function () {
+                    if (window.K2VoiceInput && window.K2VoiceInput.version === "0.2.1") {
+                        resolve(window.K2VoiceInput);
+                    } else {
+                        reject(new Error("Voice Input library version mismatch"));
+                    }
+                };
+                script.onerror = function () {
+                    script.remove();
+                    reject(new Error("Could not load " + url));
+                };
+                document.head.appendChild(script);
+            }).catch(function (error) {
+                delete window.__k2viLoad021;
+                throw error;
+            });
+    }
+    window.__k2viLoad021.then(function (api) {
+        return api.init(config);
+    }).catch(function (error) {
+        console.error("[K2 Voice Input]", error);
+    });
+})();
+</script>
